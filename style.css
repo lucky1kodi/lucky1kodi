@@ -48,18 +48,18 @@ a { color: inherit; }
   pointer-events: none;
 
   background:
-  linear-gradient(
-    110deg,
-    rgba(255, 23, 59, 0.27),
-                  transparent 48%,
-                  rgba(0, 0, 0, 0.45)
-  ),
-  linear-gradient(
-    0deg,
-    var(--ink) 0%,
-                  rgba(8, 9, 11, 0.65) 45%,
-                  rgba(8, 9, 11, 0.25) 100%
-  );
+    linear-gradient(
+      110deg,
+      rgba(255, 23, 59, 0.08),
+      transparent 48%,
+      rgba(0, 0, 0, 0.14)
+    ),
+    linear-gradient(
+      0deg,
+      rgba(8, 9, 11, 0.65) 0%,
+      rgba(8, 9, 11, 0.20) 45%,
+      rgba(8, 9, 11, 0.075) 100%
+    );
 }
 
 .texture {
@@ -67,13 +67,26 @@ a { color: inherit; }
   inset: -40%;
   z-index: 2;
   pointer-events: none;
-  opacity: 0.11;
+  opacity: 0.033;/*The grain on the bg video*/
 
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 
   animation: grain 0.22s steps(2) infinite;
 }
 
+.sound-toggle {
+  background: transparent;
+  color: var(--mint);
+  border: 1px solid var(--mint);
+  padding: 9px 13px;
+  font: 10px var(--mono);
+  cursor: pointer;
+}
+
+.sound-toggle:hover {
+  background: var(--mint);
+  color: var(--ink);
+}
 
 .hero-intro {
   padding: 28px 0;

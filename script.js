@@ -3,7 +3,7 @@
   Replace these placeholders. No credentials or private API keys are used.
 */
 const GITHUB_USERNAME = "lucky1kodi";
-const LINKEDIN_REVIEWS_URL = "https://www.linkedin.com/feed/update/urn:li:activity:7518677201987391488/"; // Replace with your public reviews post/profile URL.
+const LINKEDIN_REVIEWS_URL = "https://www.linkedin.com/feed/update/urn:li:activity:7539750753561808897/"; // Replace with your public reviews post/profile URL.
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
