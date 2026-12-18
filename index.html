@@ -1,31 +1,179 @@
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Currently Being Built</title>
-  <style>
-    body {
-      margin: 0;
-      height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background-color: #111;
-      color: #fff;
-      font-family: system-ui, -apple-system, sans-serif;
-      text-align: center;
-    }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff173b">
+  <meta name="description" content="Vinay Raju — portfolio, projects and selected work.">
 
-    h1 {
-      font-size: clamp(3rem, 10vw, 8rem);
-      margin: 0;
-      padding: 20px;
-      letter-spacing: -0.02em;
-    }
-  </style>
+  <title>VINAY RAJU — PORTFOLIO</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <h1>Currently being Built</h1>
+
+  <!-- Background video -->
+<div class="video-wall" aria-hidden="true">
+  <iframe
+    src="https://www.youtube.com/embed/c8zflXIptxk?si=ALh8_jr7WOXoPtpW&autoplay=1&mute=1&controls=0&loop=1&playlist=c8zflXIptxk&playsinline=1&start=6&rel=0"
+    title="Background animation"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+</div>
+
+  <!-- Visual overlays -->
+  <div class="video-tint" aria-hidden="true"></div>
+  <div class="texture" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#top">VR<span>✳</span></a>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#work">Works</a>
+      <a href="#reviews">Reviews</a>
+      <a id="github-nav" href="https://github.com/lucky1kodi" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+
+    <span class="top-index">INDEPENDENT PORTFOLIO / 001</span>
+  </header>
+
+  <main id="top">
+
+    <!-- Introduction -->
+    <section class="hero" id="about">
+
+      <div class="hero-kicker">
+        <span class="pulse"></span>
+        PERSONAL ARCHIVE — OPEN TO THE WORLD
+      </div>
+
+      <div class="hero-intro">
+        <span>✳ INDEPENDENT / CREATIVE / TECHNICAL</span>
+        <p>PROJECTS &nbsp; / &nbsp; EXPERIMENTS &nbsp; / &nbsp; IDEAS</p>
+      </div>
+
+      <div class="hero-title-row">
+
+        <h1>
+          VINAY<br>
+          <em>RAJU</em><span class="title-star">✳</span>
+        </h1>
+
+        <div class="hero-copy">
+          <p class="micro-label">A LITTLE ABOUT THIS PLACE</p>
+
+          <p>
+            A living collection of things I build, break, learn,
+            and put back together. Browse around.
+          </p>
+
+          <a class="text-link" href="#work">
+            SCROLL TO EXPLORE <span>↘</span>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="hero-bottom">
+        <span>NO. 001 — PORTFOLIO</span>
+        <span>MADE OF CURIOSITY <b>✳</b></span>
+        <span>SCROLL ↓</span>
+      </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section class="section work-section" id="work">
+
+      <div class="section-heading">
+        <div>
+          <p class="micro-label">01 / THINGS I'VE MADE</p>
+          <h2>SELECTED<br><em>WORKS.</em></h2>
+        </div>
+
+        <p class="section-aside">
+          A live window into my public GitHub repositories.
+          Pick a project to inspect its source.
+        </p>
+      </div>
+
+      <div id="repo-grid" class="repo-grid" aria-live="polite">
+        <p class="loading">
+          FETCHING PUBLIC REPOSITORIES<span class="blink">...</span>
+        </p>
+      </div>
+
+      <div class="section-foot">
+        <span>PUBLIC REPOS ONLY</span>
+        <a class="text-link" id="github-all"
+           href="https://github.com/lucky1kodi"
+           target="_blank" rel="noopener noreferrer">
+          VIEW EVERYTHING ON GITHUB ↗
+        </a>
+      </div>
+
+    </section>
+
+    <!-- Reviews -->
+    <section class="section reviews-section" id="reviews">
+
+      <div class="section-heading">
+        <div>
+          <p class="micro-label">02 / WHAT PEOPLE SAY</p>
+          <h2>WORDS<br><em>FROM OTHERS.</em></h2>
+        </div>
+
+        <div class="review-copy">
+          <p>
+            Reviews and feedback live on LinkedIn. I keep the
+            conversation there, on the original post, rather than
+            building a fake comment section here.
+          </p>
+
+          <a class="text-link review-link"
+             id="linkedin-reviews"
+             href="https://www.linkedin.com/"
+             target="_blank" rel="noopener noreferrer">
+            READ THE REVIEWS ON LINKEDIN <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="review-banner">
+        <span class="review-mark">“</span>
+
+        <p>
+          REAL PEOPLE.<br>
+          <em>REAL FEEDBACK.</em>
+        </p>
+
+        <span class="review-side">
+          FOLLOW THE LINK<br>
+          TO THE ORIGINAL POST ↗
+        </span>
+      </div>
+
+    </section>
+
+    <footer>
+      <a class="brand footer-brand" href="#top">VR<span>✳</span></a>
+
+      <span>© <span id="year"></span> VINAY RAJU</span>
+
+      <a class="text-link" href="#top">BACK TO TOP ↑</a>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
